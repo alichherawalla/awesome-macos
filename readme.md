@@ -516,6 +516,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 
 - [MacGPT](https://www.macgpt.com/) - ChatGPT on your mac and menubar. ![Free][free] ![Dollar][mon]
 - [Netron](https://netron.app/) - Visualizer for neural network, deep learning, and machine learning models. ![Open Source][oss]
+- [Off Grid AI Desktop](https://getoffgridai.co/desktop) - Private, on-device AI suite for Apple Silicon - local LLM chat, image generation, voice dictation, and RAG search over your own data, with no account, telemetry, or cloud. ![Open Source][oss] ![Free][free]
 
 ### Markdown Editors
 
